@@ -1,6 +1,15 @@
 # Hi, I'm Tymofii Rodin 👋
 
-### Front-End Developer | React • TypeScript • Next.js
+## Current Focus
+
+- React
+- TypeScript
+- Next.js
+- Front-End Development
+
+## Looking For
+
+Junior Front-End Developer opportunities
 
 📍 Kraków, Poland
 
