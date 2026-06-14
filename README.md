@@ -16,7 +16,7 @@ I enjoy solving problems, debugging applications, and understanding how systems 
 
 📧 Email: [matafeii38@gmail.com](mailto:matafeii38@gmail.com)
 
-🔗 LinkedIn: *(add your LinkedIn URL here)*
+🔗 LinkedIn: 
 
 🔗 GitHub: https://github.com/matafeii
 
