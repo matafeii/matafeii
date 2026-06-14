@@ -1,21 +1,67 @@
+# Hi, I'm Tymofii Rodin 👋
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:matafeii38@gmail.com) 
+### Front-End Developer | React • TypeScript • Next.js
 
-# 💻 Tech Stack:
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=matafeii&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=matafeii&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=matafeii&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+📍 Kraków, Poland
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=matafeii&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+Former Electrical Engineer and Team Lead with experience in troubleshooting complex technical systems and leading teams. Currently studying Fullstack Development at GoIT and focused on modern web technologies.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+I enjoy solving problems, debugging applications, and understanding how systems work under the hood. My current stack includes React, TypeScript, Next.js, JavaScript, HTML, CSS, Git, REST API, and modern frontend development practices.
+
+🚀 Open to Junior Front-End Developer and Trainee opportunities.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=matafeii&icon=3&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🌐 Contacts
+
+📧 Email: [matafeii38@gmail.com](mailto:matafeii38@gmail.com)
+
+🔗 LinkedIn: *(add your LinkedIn URL here)*
+
+🔗 GitHub: https://github.com/matafeii
+
+---
+
+## 💻 Tech Stack
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge\&logo=git\&logoColor=white)
+
+---
+
+## 📌 Featured Projects
+
+### NoteHub Auth
+
+Authentication application built with Next.js, TypeScript, React Query and modern frontend architecture.
+
+### React Movies
+
+Movie search application using REST API integration and React.
+
+### React Cafe
+
+React application demonstrating component architecture and state management.
+
+### Zustand Notes
+
+Project focused on state management with Zustand.
+
+---
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=matafeii\&theme=dark\&show_icons=true)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=matafeii\&theme=dark\&layout=compact)
+
+---
+
+### ⚡ Fun Fact
+
+I spent years troubleshooting electrical systems and Honda PCX scooters before I started troubleshooting React applications and Vercel deployments 😄
